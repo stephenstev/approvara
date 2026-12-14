@@ -63,11 +63,13 @@ Useful for membership sites, B2B / trade portals, partner areas and any site whe
 
 ![Dashboard widget listing users waiting for approval](screenshots/dashboard-widget.png)
 
-| Users list with status column and Approve/Reject links | Login blocked for a pending user |
-|---|---|
-| ![Users list](screenshots/screenshot-1.png) | ![Login blocked](screenshots/screenshot-2.png) |
-| **Pending filter and menu badge** | **Bulk approve** |
-| ![Pending filter](screenshots/screenshot-3.png) | ![Bulk approve](screenshots/screenshot-4.png) |
+**Settings: recipients and sender**
+
+![Settings tab with admin recipients, From name, From email and email format](screenshots/settings.png)
+
+**Editable email templates with placeholders**
+
+![Email templates with placeholders and editable subject and message](screenshots/email-templates.png)
 
 ## For developers
 
