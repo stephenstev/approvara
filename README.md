@@ -1,4 +1,4 @@
-# Approvara – User Approval
+# Approvara – New User Approval
 
 A lightweight WordPress plugin that makes every new user wait for **administrator approval** before they can log in.
 
@@ -55,13 +55,13 @@ Useful for membership sites, B2B / trade portals, partner areas and any site whe
 
 ## Screenshots
 
-| Users list with status column and Approve/Reject links | Login blocked for a pending user |
-| --- | --- |
-| ![Users list](screenshots/screenshot-1.png) | ![Login blocked](screenshots/screenshot-2.png) |
+**Users → Approvals page**
 
-| Pending filter and menu badge | Bulk approve |
-| --- | --- |
-| ![Pending filter](screenshots/screenshot-3.png) | ![Bulk approve](screenshots/screenshot-4.png) |
+![Approvals page with summary cards and the pending users table](screenshots/approvals-page.png)
+
+**Dashboard widget**
+
+![Dashboard widget listing users waiting for approval](screenshots/dashboard-widget.png)
 
 ## For developers
 
