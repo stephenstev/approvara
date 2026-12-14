@@ -1,0 +1,71 @@
+/* Approvara admin styles */
+
+/* Status badges (Users screen) */
+.column-approvara_status { width: 110px; }
+.apv-badge { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; line-height: 1.7; }
+.apv-badge--pending { background: #fcf0d0; color: #7a5600; }
+.apv-badge--approved { background: #e5f4e4; color: #1e6b2a; }
+.apv-badge--rejected { background: #fbebeb; color: #a12a2a; }
+.row-actions .apv-reject-link { color: #b32d2e; }
+
+/* Page header */
+.apv-wrap .apv-title { display: flex; align-items: center; gap: 8px; }
+.apv-wrap .apv-title .dashicons { font-size: 28px; width: 28px; height: 28px; color: #2271b1; }
+
+/* Summary cards */
+.apv-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 20px 0; max-width: 900px; }
+.apv-stat { display: flex; flex-direction: column; gap: 4px; padding: 18px 20px; background: #fff; border: 1px solid #dcdcde; border-left-width: 4px; border-radius: 0; text-decoration: none; color: #1d2327; }
+a.apv-stat:hover, a.apv-stat:focus { background: #f6f7f7; color: #1d2327; }
+.apv-stat__num { font-size: 28px; font-weight: 600; line-height: 1.1; }
+.apv-stat__label { color: #50575e; }
+.apv-stat--pending { border-left-color: #dba617; }
+.apv-stat--approved { border-left-color: #00a32a; }
+.apv-stat--rejected { border-left-color: #d63638; }
+
+/* Tabs */
+.apv-tabs { margin-bottom: 16px; }
+.apv-tab-count { display: inline-block; min-width: 18px; padding: 0 6px; margin-left: 4px; border-radius: 9px; background: #d63638; color: #fff; font-size: 11px; line-height: 18px; text-align: center; }
+
+/* Users table */
+.apv-table { max-width: 1100px; }
+.apv-table td { vertical-align: middle; }
+.apv-user { display: flex; align-items: center; gap: 10px; }
+.apv-avatar { flex: 0 0 auto; width: 32px; height: 32px; font-size: 20px; line-height: 32px; text-align: center; border-radius: 50%; background: #f0f0f1; color: #646970; }
+.apv-muted { color: #646970; font-size: 12px; }
+.apv-col-actions { white-space: nowrap; text-align: right; }
+.apv-btn-reject { color: #b32d2e !important; border-color: #d63638 !important; }
+.apv-btn-reject:hover, .apv-btn-reject:focus { background: #fcf0f1 !important; }
+
+/* Empty state */
+.apv-empty { max-width: 1100px; padding: 40px 20px; text-align: center; background: #fff; border: 1px solid #dcdcde; }
+.apv-empty .dashicons, .apv-widget-empty .dashicons { color: #00a32a; font-size: 40px; width: 40px; height: 40px; }
+.apv-empty p { font-size: 15px; margin: 10px 0 0; }
+
+/* Settings */
+.apv-card { max-width: 900px; padding: 4px 24px 16px; margin: 0 0 20px; background: #fff; border: 1px solid #dcdcde; }
+.apv-card h2 { margin-top: 18px; }
+.apv-placeholders { display: flex; flex-wrap: wrap; gap: 8px; }
+.apv-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; background: #f0f6fc; border: 1px solid #c5d9ed; border-radius: 999px; font-size: 12px; color: #1d2327; }
+.apv-chip code { background: transparent; padding: 0; font-size: 12px; }
+.apv-template { padding: 16px 0; border-top: 1px solid #f0f0f1; }
+.apv-template__head { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 8px; }
+.apv-template label { font-weight: 600; display: inline-block; margin-bottom: 4px; }
+.apv-switch { display: inline-flex; align-items: center; gap: 6px; }
+.apv-inline-form { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+/* Dashboard widget */
+.apv-widget-list { margin: 0; }
+.apv-widget-item { display: flex; align-items: center; gap: 10px; padding: 10px 0; margin: 0; border-bottom: 1px solid #f0f0f1; }
+.apv-widget-item .apv-avatar { width: 36px; height: 36px; line-height: 36px; }
+.apv-widget-info { display: flex; flex-direction: column; min-width: 0; flex: 1 1 auto; }
+.apv-widget-info strong, .apv-widget-info span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.apv-widget-actions { display: flex; gap: 6px; flex: 0 0 auto; }
+.apv-widget-footer { margin: 12px 0 0; }
+.apv-widget-empty { display: flex; align-items: center; gap: 8px; padding: 8px 0; }
+.apv-widget-empty .dashicons { font-size: 24px; width: 24px; height: 24px; }
+
+@media (max-width: 782px) {
+	.apv-stats { grid-template-columns: 1fr; }
+	.apv-col-actions { text-align: left; }
+	.apv-widget-item { flex-wrap: wrap; }
+}
